@@ -1,3 +1,5 @@
+const postgreSQL = require("../database/conexion");
+
 class encondingsControllers {
     constructor() {
         
